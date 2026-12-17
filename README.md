@@ -55,6 +55,16 @@ I am a **Computer Engineer** with a passion for developing innovative ideas and 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
+      <a href="https://ibrahimsezer.github.io/kok-bulmaca-web/index.html">
+        <img src="https://github.com/ibrahimsezer/kok-bulmaca-web/blob/main/showcase/icon_512x512.png?raw=true" height="80" alt="Kök Bulmaca">
+      </a>
+      <br><strong>Kök Bulmaca</strong><br>
+      <sub>Endless branching Turkish crossword tree &amp; timed word sprint with 3,168+ words, 7 tactical power-ups, freeform endless garden &amp; 60 FPS offline play.</sub><br><br>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+    </td>
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/ibrahimsezer/triumphus-release/releases/download/v1.0.0/triumphus.apk">
         <img src="https://github.com/ibrahimsezer/triumphus-release/blob/main/logo.png?raw=true" height="80" alt="Triumphus">
       </a>
@@ -74,6 +84,9 @@ I am a **Computer Engineer** with a passion for developing innovative ideas and 
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/AES--256--GCM-10B981?style=flat-square" />
     </td>
+  </tr>
+
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://chesswarmup.netlify.app/">
         <img src="https://github.com/ibrahimsezer/chess-warmup/blob/main/public/chesswarmup-logo.png?raw=true" height="80" alt="Chess Warmup">
@@ -84,9 +97,6 @@ I am a **Computer Engineer** with a passion for developing innovative ideas and 
       <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
     </td>
-  </tr>
-
-  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://ibrahimsezer.github.io/cs2-leaderboard/">
         <img src="https://github.com/ibrahimsezer/cs2-leaderboard/blob/main/public/icon-512.png?raw=true" height="80" alt="CS2 Leaderboard">
@@ -107,6 +117,9 @@ I am a **Computer Engineer** with a passion for developing innovative ideas and 
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" />
     </td>
+  </tr>
+
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://discord.com/oauth2/authorize?client_id=1369772830937317437">
         <img src="https://github.com/ibrahimsezer/discord_sezar_bot/blob/main/assets/sezar.jpeg?raw=true" height="80" alt="Sezar Bot">
@@ -117,10 +130,7 @@ I am a **Computer Engineer** with a passion for developing innovative ideas and 
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
     </td>
-  </tr>
-
-  <tr>
-    <td colspan="3" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://github.com/ibrahimsezer/Seezme">
         <img src="https://github.com/ibrahimsezer/Seezme/blob/main/lib/assets/appimage/logosquare.jpeg?raw=true" height="80" alt="Seezme">
       </a>
